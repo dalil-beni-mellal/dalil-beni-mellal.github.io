@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>متابعة المحلات — دليل بني ملال</title>
+<style>
+:root{--green:#123B2A;--green-d:#0C2B20;--orange:#C8792A;--orange-d:#B4631C;--cream:#F8F5EC;--line:#EDE8DC;--text:#16241B;--muted:#6E6E66;--wa:#25D366}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--text);font-family:Tajawal,-apple-system,"Segoe UI",Tahoma,sans-serif;font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.top{background:var(--green);color:#fff;position:sticky;top:0;z-index:9}
+.top-in{max-width:640px;margin:0 auto;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:16px}
+.brand i{width:30px;height:30px;border-radius:10px;background:rgba(255,255,255,.14);display:grid;place-items:center;font-style:normal}
+.prog{font-size:12.5px;font-weight:800;background:rgba(255,255,255,.14);border-radius:999px;padding:6px 11px;font-variant-numeric:tabular-nums}
+.wrap{max-width:640px;margin:0 auto;padding:12px 14px 40px}
+.filters{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;margin:0 0 12px}
+.f-row{display:flex;gap:8px;flex-wrap:wrap}
+.f-row>*{flex:1 1 46%}
+label.f-l{display:block;font-size:11.5px;font-weight:700;color:#33402F;margin:0 0 4px}
+select,input[type=search]{width:100%;border:1px solid #E4DCCB;border-radius:11px;padding:10px 11px;font:inherit;font-size:14px;background:#fff;color:var(--text)}
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
+.chip{border:1px solid #E4DCCB;background:#fff;border-radius:999px;padding:7px 12px;font:inherit;font-size:12.5px;font-weight:700;color:#33402F;cursor:pointer}
+.chip.on{background:var(--green);border-color:var(--green);color:#fff}
+.count{font-size:12px;color:var(--muted);margin:8px 0 0}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:13px;margin:0 0 10px}
+.card.done{opacity:.55}
+.c-head{display:flex;align-items:flex-start;gap:9px}
+.c-name{font-size:15.5px;font-weight:800;margin:0;line-height:1.35;flex:1}
+.c-name a{color:var(--green)}
+.c-done{flex:0 0 auto;width:26px;height:26px;border-radius:8px;border:1.5px solid #D9CFB8;background:#fff;cursor:pointer;display:grid;place-items:center;font-size:14px;color:transparent}
+.c-done.on{background:var(--green);border-color:var(--green);color:#fff}
+.c-meta{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 0;font-size:11.5px;color:var(--muted)}
+.tag{background:#F3EEE2;border-radius:999px;padding:3px 9px;font-weight:700;color:#5c584d}
+.tag.mob{background:#E7F6EC;color:#12703E}
+.c-tel{display:inline-block;margin:8px 0 0;font-size:15px;font-weight:800;color:var(--text);direction:ltr;font-variant-numeric:tabular-nums}
+.btns{display:flex;gap:8px;margin-top:10px}
+.btns a,.btns button{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;border-radius:12px;padding:11px 8px;font:inherit;font-size:13.5px;font-weight:800;border:1px solid transparent;cursor:pointer}
+.b-wa{background:var(--wa);color:#0b3d20}
+.b-call{background:var(--green);color:#fff}
+.b-copy{background:#fff;border-color:#E4DCCB;color:#33402F;flex:0 0 auto;padding:11px 12px}
+.b-copy.ok{background:#E7F6EC;border-color:#CBE8D6;color:#12703E}
+details{margin-top:9px;border-top:1px dashed var(--line);padding-top:9px}
+summary{cursor:pointer;font-size:12.5px;font-weight:800;color:#7a4a12;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"▸ ";font-size:11px}
+details[open] summary::before{content:"▾ "}
+.d-body{margin-top:8px}
+.d-text{background:#FCFAF4;border:1px solid #EFE2C8;border-radius:11px;padding:10px 11px;font-size:13px;line-height:1.8;white-space:pre-wrap;color:#3d4a42}
+.d-acts{display:flex;gap:8px;margin-top:8px}
+.d-acts a,.d-acts button{flex:1;display:flex;align-items:center;justify-content:center;border-radius:11px;padding:9px;font:inherit;font-size:12.5px;font-weight:800;border:1px solid #E4DCCB;background:#fff;color:#33402F;cursor:pointer}
+.d-acts a.wa{background:var(--wa);border-color:var(--wa);color:#0b3d20}
+.note{font-size:11.5px;color:#8a6a3a;margin:6px 0 0;line-height:1.7}
+.empty{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center;color:var(--muted);font-size:13.5px}
+.more{width:100%;background:#fff;border:1px solid #E4DCCB;border-radius:12px;padding:12px;font:inherit;font-weight:800;font-size:13.5px;color:#33402F;margin-top:6px;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="top"><div class="top-in">
+  <span class="brand"><i>☎</i> متابعة المحلات</span>
+  <span class="prog" id="prog">0 / 0</span>
+</div></div>
+
+<main class="wrap">
+  <div class="filters">
+    <div class="f-row">
+      <div><label class="f-l" for="fArea">الحي</label><select id="fArea"></select></div>
+      <div><label class="f-l" for="fCat">الفئة</label><select id="fCat"></select></div>
+    </div>
+    <div class="f-row" style="margin-top:8px">
+      <div style="flex:1 1 100%"><label class="f-l" for="fQ">قلب على محل</label><input id="fQ" type="search" placeholder="سمية المحل ولا رقم"></div>
+    </div>
+    <div class="chips">
+      <button class="chip" id="cWa" type="button">غير اللي عندهم واتساب</button>
+      <button class="chip" id="cTodo" type="button">غير اللي ما تواصلتش</button>
+      <button class="chip" id="cReset" type="button">صفّر التقدم</button>
+    </div>
+    <p class="count" id="count"></p>
+  </div>
+  <div id="list"></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  var BASE = 'https://dalil-beni-mellal.github.io/b/';
+  var DONE_KEY = 'bm_outreach_done';
+  var done = {};
+  try { done = JSON.parse(localStorage.getItem(DONE_KEY) || '{}'); } catch (e) { done = {}; }
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function norm(p) {
+    p = String(p || '').replace(/\D/g, '');
+    if (p.indexOf('00212') === 0) p = '212' + p.slice(5);
+    else if (p.charAt(0) === '0') p = '212' + p.slice(1);
+    return p;
+  }
+  function pretty(p) {
+    var n = norm(p);
+    if (n.indexOf('212') !== 0) return n;
+    var r = '0' + n.slice(3);
+    return r.replace(/(\d{4})(\d{2})(\d{2})(\d{2})/, '$1 $2 $3 $4');
+  }
+  function isMob(p) { return /^212[67]/.test(norm(p)); }
+
+  function firstMsg(b, url) {
+    return 'سلام، معاك يوسف من «دليل بني ملال». درت ليك صفحة فالدليل على ' + b.n + '، فيها السمية والعنوان والتيليفون باش الناس يلقاوك ملي كيقلبو فبني ملال.\n' +
+      'هادي هي الصفحة: ' + url + '\n' +
+      'إلا بغيتي نبدل شي حاجة فيها ولا نزيدو تصاور، غير قولها ليا ونديرها ليك.';
+  }
+  function followMsg(b, url) {
+    return 'سلام، عاودت عليك بالخف على صفحة ' + b.n + ' فدليل بني ملال: ' + url + '\n' +
+      'إلا بغيتي تصاور المحل والمنيو والعروض تبان فوقها، عندنا باك ب 690 درهم.\n' +
+      'وإلا ما بغيتيش، صافي، ما نعاودش ليك.';
+  }
+  function callScript(b) {
+    return 'سلام، معاك يوسف من «دليل بني ملال». درت ليك صفحة مجانية على ' + b.n + ' فيها السمية والعنوان والتيليفون ديال المحل. بغيت نتأكد واش عرفتيها، وواش بغيتي نبدل فيها شي حاجة ولا نزيدو تصاور.';
+  }
+
+  var rows = [], areas = {}, cats = {};
+  fetch('../data.json', { cache: 'no-store' })
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      (d.businesses || []).forEach(function (b) {
+        var phones = (b.p || []).concat(b.m || []).filter(Boolean);
+        if (!phones.length) return;
+        var mob = phones.filter(isMob)[0] || null;
+        var tel = phones[0];
+        rows.push({ b: b, tel: tel, wa: mob, area: b.ar || '', cat: b.c || '' });
+        areas[b.ar || ''] = (areas[b.ar || ''] || 0) + 1;
+        cats[b.c || ''] = (cats[b.c || ''] || 0) + 1;
+      });
+      rows.sort(function (a, b) {
+        return (a.area || 'zzz').localeCompare(b.area || 'zzz', 'ar') || a.b.n.localeCompare(b.b.n, 'ar');
+      });
+      fillSelect('fArea', areas, 'كل الأحياء');
+      fillSelect('fCat', cats, 'كل الفئات');
+      render();
+    })
+    .catch(function () {
+      document.getElementById('list').innerHTML = '<div class="empty">ما قدرناش نقراو اللائحة. عاود حمّل الصفحة.</div>';
+    });
+
+  function fillSelect(id, map, allLabel) {
+    var sel = document.getElementById(id);
+    var keys = Object.keys(map).sort(function (a, b) { return map[b] - map[a]; });
+    var html = '<option value="">' + allLabel + ' (' + Object.keys(map).reduce(function (s, k) { return s + map[k]; }, 0) + ')</option>';
+    keys.forEach(function (k) {
+      html += '<option value="' + esc(k) + '">' + esc(k || 'بلا حي') + ' (' + map[k] + ')</option>';
+    });
+    sel.innerHTML = html;
+  }
+
+  var state = { area: '', cat: '', q: '', waOnly: false, todoOnly: false, shown: 60 };
+  function filtered() {
+    var q = state.q.trim();
+    return rows.filter(function (r) {
+      if (state.area && r.area !== state.area) return false;
+      if (state.cat && r.cat !== state.cat) return false;
+      if (state.waOnly && !r.wa) return false;
+      if (state.todoOnly && done[r.b.s]) return false;
+      if (q && (r.b.n.indexOf(q) === -1 && (r.tel || '').indexOf(q) === -1)) return false;
+      return true;
+    });
+  }
+
+  function card(r) {
+    var b = r.b, url = BASE + b.s + '/';
+    var m1 = firstMsg(b, url), m2 = followMsg(b, url), sc = callScript(b);
+    var isDone = !!done[b.s];
+    return '<article class="card' + (isDone ? ' done' : '') + '" data-slug="' + esc(b.s) + '">' +
+      '<div class="c-head">' +
+        '<h3 class="c-name"><a href="' + url + '" target="_blank" rel="noopener">' + esc(b.n) + '</a></h3>' +
+        '<button class="c-done' + (isDone ? ' on' : '') + '" type="button" data-done="' + esc(b.s) + '" aria-label="درت هاد المحل">✓</button>' +
+      '</div>' +
+      '<div class="c-meta">' +
+        (r.area ? '<span class="tag">' + esc(r.area) + '</span>' : '') +
+        (r.cat ? '<span class="tag">' + esc(r.cat) + '</span>' : '') +
+        '<span class="tag' + (r.wa ? ' mob' : '') + '">' + (r.wa ? 'واتساب' : 'ثابت') + '</span>' +
+      '</div>' +
+      '<a class="c-tel" href="tel:' + esc(r.tel) + '">' + esc(pretty(r.tel)) + '</a>' +
+      '<div class="btns">' +
+        (r.wa
+          ? '<a class="b-wa" href="https://wa.me/' + norm(r.wa) + '?text=' + encodeURIComponent(m1) + '" target="_blank" rel="noopener">واتساب</a>'
+          : '<button class="b-copy" type="button" data-copy="' + esc(m1) + '">نسخ الرسالة</button>') +
+        '<a class="b-call" href="tel:' + esc(r.tel) + '">عيّط</a>' +
+        (r.wa ? '<button class="b-copy" type="button" data-copy="' + esc(m1) + '">نسخ</button>' : '') +
+      '</div>' +
+      '<details><summary>اللي تقولو فالتيليفون</summary><div class="d-body">' +
+        '<div class="d-text">' + esc(sc) + '</div>' +
+        '<div class="d-acts"><button type="button" data-copy="' + esc(sc) + '">نسخ السكريبت</button></div>' +
+      '</div></details>' +
+      '<details><summary>رسالة المتابعة — ماشي رسالة أولى</summary><div class="d-body">' +
+        '<div class="d-text">' + esc(m2) + '</div>' +
+        '<div class="d-acts">' +
+          '<a class="wa" href="https://wa.me/' + norm(r.wa || r.tel) + '?text=' + encodeURIComponent(m2) + '" target="_blank" rel="noopener">صيفطها</a>' +
+          '<button type="button" data-copy="' + esc(m2) + '">نسخ</button>' +
+        '</div>' +
+        '<p class="note">غير للّي قرا وما جاوبش. كتبان فيها 690 مرة وحدة، بلا ضغط.</p>' +
+      '</div></details>' +
+    '</article>';
+  }
+
+  function render() {
+    var list = filtered();
+    var total = rows.length, dn = Object.keys(done).length;
+    document.getElementById('prog').textContent = dn + ' من ' + total;
+    document.getElementById('count').textContent = list.length + ' محل فهاد الاختيار';
+    var box = document.getElementById('list');
+    if (!list.length) { box.innerHTML = '<div class="empty">ما كاين حتى محل فهاد الاختيار.</div>'; return; }
+    var slice = list.slice(0, state.shown);
+    box.innerHTML = slice.map(card).join('') +
+      (list.length > slice.length ? '<button class="more" id="more" type="button">زيد ' + Math.min(60, list.length - slice.length) + ' محل</button>' : '');
+    var more = document.getElementById('more');
+    if (more) more.addEventListener('click', function () { state.shown += 60; render(); });
+  }
+
+  function bind() {
+    document.getElementById('fArea').addEventListener('change', function (e) { state.area = e.target.value; state.shown = 60; render(); });
+    document.getElementById('fCat').addEventListener('change', function (e) { state.cat = e.target.value; state.shown = 60; render(); });
+    var q = document.getElementById('fQ');
+    q.addEventListener('input', function (e) { state.q = e.target.value; state.shown = 60; render(); });
+    document.getElementById('cWa').addEventListener('click', function (e) {
+      state.waOnly = !state.waOnly; e.target.classList.toggle('on', state.waOnly); state.shown = 60; render();
+    });
+    document.getElementById('cTodo').addEventListener('click', function (e) {
+      state.todoOnly = !state.todoOnly; e.target.classList.toggle('on', state.todoOnly); state.shown = 60; render();
+    });
+    document.getElementById('cReset').addEventListener('click', function () {
+      if (!confirm('تصفّر التقدم كامل؟')) return;
+      done = {}; try { localStorage.setItem(DONE_KEY, '{}'); } catch (e) {}
+      render();
+    });
+    document.getElementById('list').addEventListener('click', function (e) {
+      var d = e.target.closest('[data-done]');
+      if (d) {
+        var slug = d.getAttribute('data-done');
+        if (done[slug]) delete done[slug]; else done[slug] = 1;
+        try { localStorage.setItem(DONE_KEY, JSON.stringify(done)); } catch (e) {}
+        render();
+        return;
+      }
+      var c = e.target.closest('[data-copy]');
+      if (c) {
+        var txt = c.getAttribute('data-copy');
+        var ok = function () {
+          var old = c.textContent;
+          c.textContent = 'تنسخ ✓'; c.classList.add('ok');
+          setTimeout(function () { c.textContent = old; c.classList.remove('ok'); }, 1400);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(txt).then(ok).catch(function () { legacy(txt, ok); });
+        } else legacy(txt, ok);
+      }
+    });
+  }
+  function legacy(txt, ok) {
+    var ta = document.createElement('textarea');
+    ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); ok(); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+  bind();
+})();
+</script>
+</body>
+</html>
