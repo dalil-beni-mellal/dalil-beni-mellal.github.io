@@ -199,8 +199,10 @@ details[open] summary::before{content:"▾ "}
       '<details><summary>رسالة المتابعة — ماشي رسالة أولى</summary><div class="d-body">' +
         '<div class="d-text">' + esc(m2) + '</div>' +
         '<div class="d-acts">' +
-          '<a class="wa" href="https://wa.me/' + norm(r.wa || r.tel) + '?text=' + encodeURIComponent(m2) + '" target="_blank" rel="noopener">صيفطها</a>' +
-          '<button type="button" data-copy="' + esc(m2) + '">نسخ</button>' +
+          (r.wa
+            ? '<a class="wa" href="https://wa.me/' + norm(r.wa) + '?text=' + encodeURIComponent(m2) + '" target="_blank" rel="noopener">صيفطها</a>'
+            : '') +
+          '<button type="button" data-copy="' + esc(m2) + '">نسخ الرسالة</button>' +
         '</div>' +
         '<p class="note">غير للّي قرا وما جاوبش. كتبان فيها 690 مرة وحدة، بلا ضغط.</p>' +
       '</div></details>' +
