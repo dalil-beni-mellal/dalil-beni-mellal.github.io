@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /files/
 
 Sitemap: https://dalil-beni-mellal.github.io/sitemap.xml
